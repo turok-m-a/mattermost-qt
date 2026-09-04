@@ -1,5 +1,5 @@
 ![Build status](https://github.com/turok-m-a/mattermost-qt/actions/workflows/build.yaml/badge.svg?branch=master)
-
+# WARNING: This branch contains unverified AI code from other developer(s). I am not responsible for any consequences of using this version.
 # mattermost-qt
 Mattermost native desktop client, using the QT framework
 
