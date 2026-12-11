@@ -1,5 +1,5 @@
 ![Build status](https://github.com/turok-m-a/mattermost-qt/actions/workflows/build.yaml/badge.svg?branch=master)
-# [unverified vibecode version (by Ri0n) with many improvements is available](https://github.com/turok-m-a/mattermost-qt/tree/vibecode)
+# [unverified vibecode version (by Ri0n) with many improvements is available](https://github.com/Ri0n/matterleast)
 # mattermost-qt
 Mattermost native desktop client, using the QT framework
 
